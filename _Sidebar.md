@@ -1,5 +1,5 @@
 * Home
 * Commands
-** How to use commands
-** sleep
-** random
+    * How to use commands
+    * sleep
+    * random
