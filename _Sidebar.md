@@ -4,4 +4,4 @@
     * sleep
     * random
 * Development
-    * Requested commands
+    * [Requested commands](https://github.com/camd67/moebot/wiki/Requested-commands)
