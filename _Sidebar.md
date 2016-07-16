@@ -9,3 +9,4 @@
     * [goodshit](https://github.com/camd67/moebot/wiki/goodshit)
 * Development
     * [Requested commands](https://github.com/camd67/moebot/wiki/Requested-commands)
+    * [Contributing](https://github.com/camd67/moebot/wiki/contributing)
