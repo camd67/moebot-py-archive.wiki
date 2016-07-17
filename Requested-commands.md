@@ -5,3 +5,4 @@ Please submit your command requests to the [command request issue](https://githu
 ----
 
 Requested Commands:
+`moe upload` [issue](https://github.com/camd67/moebot/issues/13)
