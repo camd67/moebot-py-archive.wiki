@@ -1,7 +1,8 @@
 * [Home](https://github.com/camd67/moebot/wiki/Home)
+
 * Commands
     * [How to use commands](https://github.com/camd67/moebot/wiki/How-to-use-commands)
-        * Early test & development
+    * Early development
         * [count](https://github.com/camd67/moebot/wiki/count)
         * [sleep](https://github.com/camd67/moebot/wiki/sleep)
     * Image related
@@ -10,8 +11,9 @@
     * Memes
         * [brainpower](https://github.com/camd67/moebot/wiki/brainpower)
         * [goodshit](https://github.com/camd67/moebot/wiki/goodshit)
-    * Utility and server management
+    * Utility
         * [game](https://github.com/camd67/moebot/wiki/game)
+
 * Development
     * [Requested commands](https://github.com/camd67/moebot/wiki/Requested-commands)
     * [Contributing](https://github.com/camd67/moebot/wiki/contributing)
