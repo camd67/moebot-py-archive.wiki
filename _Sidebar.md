@@ -15,6 +15,7 @@
         * [goodshit](https://github.com/camd67/moebot/wiki/goodshit)
     * Utility
         * [game](https://github.com/camd67/moebot/wiki/game)
+        * [help](https://github.com/camd67/moebot/wiki/help)
 
 ----
 
