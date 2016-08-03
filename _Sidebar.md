@@ -10,9 +10,11 @@
     * Image related
         * [random](https://github.com/camd67/moebot/wiki/random)
         * [danb](https://github.com/camd67/moebot/wiki/danbooru)
+        * [smug](https://github.com/camd67/moebot/wiki/smug)
     * Memes
         * [brainpower](https://github.com/camd67/moebot/wiki/brainpower)
         * [goodshit](https://github.com/camd67/moebot/wiki/goodshit)
+        * [pasta](https://github.com/camd67/moebot/wiki/pasta)
     * Utility
         * [game](https://github.com/camd67/moebot/wiki/game)
         * [help](https://github.com/camd67/moebot/wiki/help)
