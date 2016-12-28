@@ -22,5 +22,6 @@
 ----
 
 * Development
+    * [Permission levels](https://github.com/camd67/moebot/wiki/permissions)
     * [Requested commands](https://github.com/camd67/moebot/wiki/Requested-commands)
     * [Contributing](https://github.com/camd67/moebot/wiki/contributing)
