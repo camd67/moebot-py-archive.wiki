@@ -17,6 +17,7 @@
         * [pasta](https://github.com/camd67/moebot/wiki/pasta)
     * Utility
         * [game](https://github.com/camd67/moebot/wiki/game)
+        * [rules](https://github.com/camd67/moebot/wiki/rules)
         * [help](https://github.com/camd67/moebot/wiki/help)
 
 ----
